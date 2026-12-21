@@ -1,0 +1,10 @@
+.env
+bin/
+tmp/
+vendor/
+*.exe
+*.dll
+.idea/
+.vscode/
+docs/swagger.json
+docs/swagger.yaml
